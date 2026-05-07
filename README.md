@@ -1,66 +1,83 @@
-Table of contents
+# TO FIND WHAT WAS ONCE LOST
+---
 
-0.0 About
-0.1 Features
-0.2 Installation
-0.3 Contact
+# 2. Project Description
 
-0.0 About
+A Python-based Lost and Found Management System designed to improve the inefficient and unorganized lost-and-found process at Philippine Science High School CALABARZON Region Campus. The system allows students and faculty to report, track, and retrieve lost items through an organized and user-friendly platform with secure login features, notification systems, and item categorization. By using databases and survey-based categorization, the project aims to make recovering lost belongings faster, easier, and more reliable while helping the school maintain a cleaner and more efficient campus environment.
 
-This project aims to reduce the items lost by scholars in Philippine Science High School CALABARZON Region Campus in Batangas City. Lost items are a prevalent problem observed by the developers among campus, and this program was created in order to solve that problem. 
+---
 
-0.1 Features
+# 3. Objectives
 
-User Authentication System
-Allows new or existing users to log into their personal account using a password or passkey.
+List measurable goals of the project.
 
-Organized Main Menu
-Organizes the features accordingly in a condensed and optimized manner to allow users to have a smooth, lag free experience.
+Example:
+- To create a centralized lost and found system
+- To improve item tracking on campus
+- To notify users about missing or found items
 
-Report Missing Item
-This feature allows users to report missing items. This sends an automatic signal to the program that there is an item missing.
-A notification will be sent out to users.
-“{Missing Item Reporter} has reported a {Missing Item} on campus.”
+---
 
-Alert Notification System
-Notifies the user and staff of a found, missing, or claimed item.
+# 4. Features
 
-Unclaimed Item Time Alert
-Allows the program to have a time limit of how long an item can go unclaimed.
+## Core Features
+- User Authentication System
+- Missing Item Report
+- Found Item Report
+- Notification System
+- Claim Verification
 
-Long-Term Missing Item Request Storage
-The request for the pending item can last for only 6 years. 
+## Additional Features
+- Dashboard
+- Random Ticket Generator
+- Long-Term Data Storage
 
-0.2 Installation
+---
 
-How to install program 
-Click on the provided Python File
-- (python file)
-Download the file
-Open the .py file
-Open in Python
-Run the program
+# 5. Program Requirements
 
-0.3 Contact
+## Programming Language
+- Python
 
-Project Developers
+## Libraries / Tools
+- Tkinter
+- Random
+- Datetime
 
-Alexandra Dominique Dimacuha
-Email : abdimacuha@cbzrc.pshs.edu.ph
-Facebook : https://www.facebook.com/share/17G32Uv7xz/?mibextid=wwXIfr
+## System Requirements
+- Python 3.x
+- Windows / macOS / Linux
 
-Joaquin Alonzo Madrid
-Email : jdmadrid@cbzrc.pshs.edu.ph
-Facebook : https://www.facebook.com/share/1FUoRc16E8/?mibextid=wwXIfr
+---
 
-Trevor Joseph Valencia
-Email: tlvalencia@cbzrc.pshs.edu.ph
-Facebook : https://www.facebook.com/share/1KF4xsY4tp/?mibextid=wwXIfr
+# 6. How to Run the Program
 
-Jhoelliene Alaine Flores
-Email: jlflores@cbzrc.pshs.edu.ph
-Facebook: https://www.facebook.com/share/17m9sfmfQZ/?mibextid=wwXIfr
+Step-by-step installation process.
 
-Matteo Chiam
-Email: mcchiam@cbzrc.pshs.edu.ph
-Facebook : https://www.facebook.com/share/1KF4xsY4tp/?mibextid=wwXIfr
+Example:
+
+1. Download the Python file
+2. Install Python 3.x
+3. Open the file in an IDE
+4. Run the program
+
+---
+
+# 7. Screenshort or Sample Output
+
+<img width="2048" height="1280" alt="image" src="https://github.com/user-attachments/assets/35d95143-ea41-461d-b0dd-83aa748df157" />
+<img width="2048" height="445" alt="image" src="https://github.com/user-attachments/assets/c6ce13d5-4c79-4cdf-a831-67a1fd83e968" />
+<img width="2048" height="1280" alt="image" src="https://github.com/user-attachments/assets/08c25267-f7d2-4aa7-9cdd-c51d89cef374" />
+<img width="2048" height="1280" alt="image" src="https://github.com/user-attachments/assets/53589b5c-f5f6-41e0-8408-f3b0d555d6f0" />
+
+---
+
+# 8. Authors/Contributors and contributions
+
+Chiam: Participated in all papers, flowcharts, and created code.
+Dimacuha: Participated in Quarter 1 paper, flowchart, and readme file.
+Flores: Participated in all papers, created code, defense presentation creator, and final ReadMe file.
+Madrid: Participated in Quarter 1 paper and flowcharts.
+Valencia: Participated in all papers, created code, and tester.
+
+
